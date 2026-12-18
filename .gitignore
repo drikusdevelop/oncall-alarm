@@ -1,0 +1,4 @@
+.DS_Store
+build/
+# Holds your light switch's key.
+lights.json

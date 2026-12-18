@@ -1,0 +1,8 @@
+{
+  "address": "192.168.1.50",
+  "key": "16 character key",
+  "channels": {
+    "1": "hall",
+    "2": "porch"
+  }
+}
